@@ -7,7 +7,7 @@ export const News = () => {
         <div class="news-container fade-up delay-100">
           <div class="news-list">
             
-            <a href="https://www.homepro.jp/kaisha/325246/" target="_blank" rel="noopener noreferrer" class="news-item">
+            <a href="https://www.facebook.com/people/%E6%9F%BF%E6%9C%AC%E3%83%9B%E3%83%BC%E3%83%A0/100063448640002/" target="_blank" rel="noopener noreferrer" class="news-item">
               <div class="news-icon">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
