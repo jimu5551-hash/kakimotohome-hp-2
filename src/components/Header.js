@@ -13,7 +13,9 @@ export const Header = () => {
             <li class="nav-item"><a href="#philosophy" class="nav-link">私たちについて</a></li>
             <li class="nav-item"><a href="#services" class="nav-link">事業案内</a></li>
             <li class="nav-item"><a href="#company" class="nav-link">会社概要</a></li>
+            <!-- 一時的に非表示（リンク先閉鎖のため。再開時にコメント解除）
             <li class="nav-item"><a href="https://tenshoku.mynavi.jp/jobinfo-471574-1-1-1/" target="_blank" rel="noopener noreferrer" class="nav-link nav-link-recruit">採用情報</a></li>
+            -->
             <li class="header-contact nav-only-contact">
                 <a href="tel:0120-654-711" class="header-tel">
                     <span class="tel-top-row">
