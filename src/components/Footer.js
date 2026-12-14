@@ -45,6 +45,7 @@ export const Footer = () => {
                 <li><a href="#company">会社概要</a></li>
                 <li><a href="#reviews">お客様の声</a></li>
                 <li><a href="#news">お知らせ</a></li>
+                <li><a href="/recruit/">採用情報</a></li>
               </ul>
             </div>
 

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="のこぎりとメジャー、墨つぼ、インパクトドライバーが置かれた作業台">
+  <defs>
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="5" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 .2  0 0 0 0 .17  0 0 0 0 .13  0 0 0 .07 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="#E6E4EC"/>
+  <rect width="800" height="800" fill="#E6E4EC" filter="url(#paper)"/>
+
+  <g stroke="#3A352F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- のこぎり -->
+    <g transform="rotate(-14 400 250)">
+      <path d="M150 210H560L560 290Q350 300 150 262Z" fill="#B4BEC6"/>
+      <path d="M150 262L162 274L174 264L186 276L198 266L210 278L222 268L234 280L246 270L258 282L270 272L282 284L294 274L306 286L318 276L330 288L342 278L354 290L366 280L378 291L390 282L402 292L414 283L426 293L438 284L450 294L462 285L474 294L486 286L498 295L510 287L522 295L534 288L546 296L560 290" fill="none" stroke-width="2.5"/>
+      <rect x="560" y="214" width="190" height="56" rx="12" fill="#C99A62"/>
+      <path d="M590 230H720M590 254H720" stroke="#A47B4C" stroke-width="2.5"/>
+    </g>
+
+    <!-- メジャー（コンベックス） -->
+    <g>
+      <rect x="110" y="430" width="170" height="170" rx="34" fill="#E8B84A"/>
+      <circle cx="195" cy="515" r="44" fill="#F3D37E"/>
+      <circle cx="195" cy="515" r="10" fill="#3A352F"/>
+      <path d="M280 560H470V588H280Z" fill="#F6EFD9"/>
+      <path d="M300 560V572M320 560V568M340 560V576M360 560V568M380 560V572M400 560V568M420 560V576M440 560V568M460 560V572" stroke-width="2"/>
+      <path d="M470 552V596" stroke-width="4"/>
+    </g>
+
+    <!-- 墨つぼ -->
+    <g transform="rotate(10 610 470)">
+      <path d="M520 420H690Q712 470 690 520H520Q500 470 520 420Z" fill="#8A5A3B"/>
+      <circle cx="575" cy="470" r="34" fill="#6E452C"/>
+      <circle cx="575" cy="470" r="8" fill="#3A352F"/>
+      <path d="M690 470H760" stroke="#3A352F" stroke-width="2" stroke-dasharray="3 6"/>
+    </g>
+
+    <!-- インパクトドライバー -->
+    <g transform="rotate(-6 520 660)">
+      <path d="M380 610H600Q624 610 624 634V650Q624 674 600 674H380Z" fill="#4E8A82"/>
+      <path d="M624 634H680M624 650H690" stroke-width="3"/>
+      <path d="M440 674L420 760H500L510 674Z" fill="#3F6F69"/>
+      <rect x="404" y="752" width="116" height="34" rx="6" fill="#3A352F"/>
+      <circle cx="420" cy="642" r="10" fill="#E6E4EC"/>
+    </g>
+  </g>
+</svg>

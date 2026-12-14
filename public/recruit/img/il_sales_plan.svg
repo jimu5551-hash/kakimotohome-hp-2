@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="図面と三角スケール、メジャー、生地見本の置かれた机">
+  <defs>
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 .2  0 0 0 0 .17  0 0 0 0 .13  0 0 0 .07 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#C9D3DA" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="800" fill="#EFE8DC"/>
+  <rect width="800" height="800" fill="#EFE8DC" filter="url(#paper)"/>
+
+  <g stroke="#3A352F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 図面 -->
+    <g transform="rotate(-5 330 380)">
+      <rect x="96" y="118" width="440" height="540" fill="#FBF9F5"/>
+      <rect x="96" y="118" width="440" height="540" fill="url(#grid)" stroke="none" opacity=".55"/>
+      <path d="M150 190H486V600H150Z" fill="none" stroke-width="7"/>
+      <path d="M150 380H300M352 380H486M318 190V330M318 430V600" fill="none" stroke-width="5"/>
+      <path d="M300 380A52 52 0 0 1 352 380" fill="none" stroke-width="2" stroke-dasharray="5 6"/>
+      <path d="M300 380V328" fill="none" stroke-width="2"/>
+      <path d="M318 330A50 50 0 0 1 368 380" fill="none" stroke-width="2" stroke-dasharray="5 6"/>
+      <rect x="360" y="440" width="92" height="56" fill="#F2DEC4" stroke-width="2.5"/>
+      <rect x="182" y="440" width="96" height="120" fill="none" stroke-width="2.5"/>
+      <path d="M182 470H278M182 500H278M182 530H278" stroke-width="2"/>
+      <circle cx="420" cy="270" r="26" fill="none" stroke-width="2.5"/>
+      <path d="M150 164H486M150 156V172M486 156V172M318 156V172" stroke-width="2"/>
+      <path d="M124 190V600M116 190H132M116 600H132" stroke-width="2"/>
+    </g>
+
+    <!-- 三角スケール -->
+    <g transform="rotate(24 470 640)">
+      <path d="M250 618H700L690 662H260Z" fill="#C8792A"/>
+      <path d="M260 640H690" stroke="#FBF9F5" stroke-width="2"/>
+      <g stroke="#FBF9F5" stroke-width="2">
+        <path d="M280 618V630M310 618V626M340 618V630M370 618V626M400 618V630M430 618V626M460 618V630M490 618V626M520 618V630M550 618V626M580 618V630M610 618V626M640 618V630M670 618V626"/>
+      </g>
+    </g>
+
+    <!-- 鉛筆 -->
+    <g transform="rotate(-38 610 360)">
+      <rect x="520" y="346" width="170" height="24" fill="#E7B577"/>
+      <path d="M520 346L486 358L520 370Z" fill="#FBF9F5"/>
+      <path d="M486 358L496 354.5V361.5Z" fill="#3A352F"/>
+      <rect x="690" y="346" width="20" height="24" fill="#B4BEC6"/>
+      <path d="M520 358H690" stroke-width="1.5" opacity=".5"/>
+    </g>
+
+    <!-- メジャー -->
+    <circle cx="660" cy="170" r="74" fill="#3A352F"/>
+    <circle cx="660" cy="170" r="54" fill="#C8792A" stroke="none"/>
+    <circle cx="660" cy="170" r="16" fill="#3A352F" stroke="none"/>
+    <path d="M600 236L560 262H596L612 238Z" fill="#E7B577"/>
+
+    <!-- 生地見本 -->
+    <g transform="rotate(8 640 520)">
+      <rect x="560" y="430" width="150" height="120" rx="6" fill="#9AA38F"/>
+      <rect x="572" y="442" width="126" height="96" rx="3" fill="none" stroke="#FBF9F5" stroke-width="2" stroke-dasharray="7 7"/>
+    </g>
+    <g transform="rotate(-6 640 590)">
+      <rect x="586" y="520" width="150" height="120" rx="6" fill="#8C9AA6"/>
+      <rect x="598" y="532" width="126" height="96" rx="3" fill="none" stroke="#FBF9F5" stroke-width="2" stroke-dasharray="7 7"/>
+    </g>
+    <g transform="rotate(3 640 660)">
+      <rect x="566" y="606" width="150" height="104" rx="6" fill="#E7B577"/>
+      <rect x="578" y="618" width="126" height="80" rx="3" fill="none" stroke="#FBF9F5" stroke-width="2" stroke-dasharray="7 7"/>
+    </g>
+
+    <!-- コーヒー -->
+    <circle cx="180" cy="712" r="58" fill="#FBF9F5"/>
+    <circle cx="180" cy="712" r="40" fill="#7A5A3F" stroke="none"/>
+    <path d="M236 700Q262 712 236 726" fill="none"/>
+  </g>
+</svg>
