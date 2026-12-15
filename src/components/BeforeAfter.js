@@ -95,6 +95,48 @@ export const BeforeAfter = () => {
             </div>
           </div>
 
+          <!-- Case 5: KS様邸 小屋裏 -->
+          <div id="ks-attic-reform" class="ba-case">
+            <div class="ba-case-header">
+              <h3 class="ba-case-title">KS様邸 小屋裏リフォーム</h3>
+            </div>
+            <div class="ba-compare-wrapper">
+              <div class="ba-bg-blur" style="background-image: url('/施工事例/ks-attic-after.jpg')"></div>
+              <img src="/施工事例/ks-attic-after.jpg" alt="KS様邸 小屋裏 施工後" class="ba-img-after" loading="lazy" />
+              <img src="/施工事例/ks-attic-before.jpg" alt="KS様邸 小屋裏 施工前" class="ba-img-before" loading="lazy" />
+              <div class="ba-label ba-label-before">Before</div>
+              <div class="ba-label ba-label-after">After</div>
+              <div class="ba-compare-handle">
+                <div class="ba-handle-line"></div>
+                <div class="ba-handle-button">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l-3 3 3 3m8-6l3 3-3 3"></path></svg>
+                </div>
+              </div>
+              <input type="range" min="0" max="100" value="50" class="ba-compare-range" aria-label="Before/After Image Comparison Slider">
+            </div>
+          </div>
+
+          <!-- Case 6: KS様邸 浴室 -->
+          <div id="ks-bath-reform" class="ba-case">
+            <div class="ba-case-header">
+              <h3 class="ba-case-title">KS様邸 浴室リフォーム</h3>
+            </div>
+            <div class="ba-compare-wrapper">
+              <div class="ba-bg-blur" style="background-image: url('/施工事例/ks-bath-after.jpg')"></div>
+              <img src="/施工事例/ks-bath-after.jpg" alt="KS様邸 浴室 施工後" class="ba-img-after" loading="lazy" />
+              <img src="/施工事例/ks-bath-before.jpg" alt="KS様邸 浴室 施工前" class="ba-img-before" loading="lazy" />
+              <div class="ba-label ba-label-before">Before</div>
+              <div class="ba-label ba-label-after">After</div>
+              <div class="ba-compare-handle">
+                <div class="ba-handle-line"></div>
+                <div class="ba-handle-button">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l-3 3 3 3m8-6l3 3-3 3"></path></svg>
+                </div>
+              </div>
+              <input type="range" min="0" max="100" value="50" class="ba-compare-range" aria-label="Before/After Image Comparison Slider">
+            </div>
+          </div>
+
         </div>
 
         <div class="ba-more-wrapper fade-up delay-300">
@@ -154,6 +196,7 @@ export const BeforeAfter = () => {
         overflow: hidden;
         box-shadow: 0 4px 24px rgba(0,0,0,0.06);
         transition: transform 0.3s ease, box-shadow 0.3s ease;
+        scroll-margin-top: 120px;
       }
 
       .ba-case-header {
