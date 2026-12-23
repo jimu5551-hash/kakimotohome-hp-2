@@ -14,7 +14,7 @@ export const Contact = () => {
             
             <div role="status" style="margin:0 0 2.5rem;padding:16px 18px;border:2px solid #b3261e;border-radius:8px;background:#fff5f4;color:#222;line-height:1.8;font-size:15px;">
               <strong>ただいま、フォームから送信できない場合があります。</strong><br>
-              お手数ですが、お電話（<a href="tel:0120-654-711" style="color:#b3261e;text-decoration:underline;">0120-654-711</a>）かメール（<a href="mailto:info@kakimotohome.com" style="color:#b3261e;text-decoration:underline;">info@kakimotohome.com</a>）でご連絡ください。
+              お手数ですが、お電話かメールでご連絡ください。<br>電話：<a href="tel:0120-654-711" style="color:#b3261e;text-decoration:underline;">0120-654-711</a><br>メール：<a href="mailto:info@kakimotohome.com" style="color:#b3261e;text-decoration:underline;">info@kakimotohome.com</a>
             </div>
             <form action="https://formsubmit.co/info@kakimotohome.com" method="POST" class="contact-form">
               <!-- FormSubmit Configuration -->
