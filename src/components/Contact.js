@@ -16,14 +16,9 @@ export const Contact = () => {
               <strong>ただいま、フォームから送信できない場合があります。</strong><br>
               お手数ですが、お電話かメールでご連絡ください。<br>電話：<a href="tel:0120-654-711" style="color:#b3261e;text-decoration:underline;">0120-654-711</a><br>メール：<a href="mailto:info@kakimotohome.com" style="color:#b3261e;text-decoration:underline;">info@kakimotohome.com</a>
             </div>
-            <form action="https://formsubmit.co/info@kakimotohome.com" method="POST" class="contact-form">
-              <!-- FormSubmit Configuration -->
-              <input type="hidden" name="_next" value="https://kakimotohome.com/">
-              <input type="hidden" name="_subject" value="【柿本ホーム産業】ウェブサイトからのお問い合わせ">
-              <input type="hidden" name="_captcha" value="false">
-              <input type="hidden" name="_language" value="ja">
-              <input type="hidden" name="_template" value="table">
-              <input type="hidden" name="_cc" value="jimu@kakimotohome.com">
+            <form action="https://ssgform.com/s/1zn0EMV2hKeo" method="POST" class="contact-form">
+              <!-- 通知先・件名・送信後のページは SSGform の管理画面で設定 -->
+              <input type="text" name="wana" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;">
 
               <div class="form-group">
                 <label for="inquiry-type">お問い合わせ内容</label>
@@ -61,7 +56,7 @@ export const Contact = () => {
               
               <div class="form-group">
                 <label for="email">メールアドレス</label>
-                <input type="email" id="email" name="返信先メールアドレス" required placeholder="例：info@kakimotohome.com">
+                <input type="email" id="email" name="メールアドレス" required placeholder="例：info@kakimotohome.com">
                 <div class="email-domains">
                   <button type="button" class="domain-btn" data-domain="@gmail.com">@gmail.com</button>
                   <button type="button" class="domain-btn" data-domain="@yahoo.co.jp">@yahoo.co.jp</button>
